@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alerta de red</title>
+<style>
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #101820;
+  color: white;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  text-align: center;
+  padding: 20px;
+}
+.contenedor {
+  max-width: 430px;
+  width: 100%;
+  background: #1e293b;
+  padding: 35px 25px;
+  border-radius: 18px;
+  box-shadow: 0 0 30px #0008;
+}
+.icono {
+  font-size: 65px;
+}
+h1 {
+  color: #ff5252;
+  font-size: 25px;
+}
+.alerta {
+  background: #451a1a;
+  border: 1px solid #ef4444;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+p {
+  line-height: 1.6;
+  color: #cbd5e1;
+}
+button {
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 14px 25px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+button:hover {
+  background: #b91c1c;
+}
+#resultado {
+  margin-top: 20px;
+  color: #fbbf24;
+}
+</style>
+</head>
+<body>
+
+<div class="contenedor">
+  <div class="icono">🚫</div>
+
+  <h1>¡ALERTA DE RED!</h1>
+
+  <div class="alerta">
+    <strong>Tu IP ha sido bloqueada
+    por el administrador de la red.</strong>
+  </div>
+
+  <p>
+    Se ha detectado una incidencia
+    de conexión en este dispositivo.
+  </p>
+
+  <p>
+    Estado de conexión:
+    <strong style="color:#ff5252">
+    BLOQUEADO
+    </strong>
+  </p>
+
+  <button onclick="reintentar()">
+    Comprobar conexión
+  </button>
+
+  <div id="resultado"></div>
+
+  <p style="font-size:11px;margin-top:30px">
+    Simulación de broma informática.
+  </p>
+</div>
+
+<script>
+function reintentar() {
+  document.getElementById("resultado").innerHTML =
+  "⚠️ Error de conexión. Inténtalo de nuevo...";
+}
+</script>
+
+</body>
+</html>
